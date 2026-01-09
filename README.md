@@ -9,7 +9,7 @@
 - 🤖 Interested in **AI Assistants, Automation & Robotics**
 - 📷 Working on **Crop Disease Detection using CNN**
 - 🛠️ Love building **low-cost smart projects**
-- 📫 How to reach me: **your-email@gmail.com**
+- 📫 How to reach me: **vikashkumar7505699041@gmail.com**
 
 ---
 
