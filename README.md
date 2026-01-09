@@ -26,7 +26,7 @@
 > AI model to detect crop diseases using leaf images  
 
 🔹 **Desktop AI Assistant (Jarvis-like)**  
-> Voice-based assistant with Python  
+> Voice-based assistant with JavaScript  
 
 🔹 **Automatic Cleaning Robot (Low Cost)**  
 > Hardware + software automation project  
